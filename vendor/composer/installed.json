@@ -1,0 +1,35 @@
+{
+    "packages": [
+        {
+            "name": "woocommerce/commerce-abilities",
+            "version": "0.4.5",
+            "version_normalized": "0.4.5.0",
+            "dist": {
+                "type": "path",
+                "url": "vendor-src/commerce-abilities",
+                "reference": "d83e3764d043ade41227d14b201cc6c795108077"
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "classmap": [
+                    "src/"
+                ]
+            },
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "description": "Shared commerce abilities, analytics, store knowledge, and readiness scoring for WooCommerce AI products.",
+            "transport-options": {
+                "symlink": false,
+                "relative": true
+            },
+            "install-path": "../woocommerce/commerce-abilities"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

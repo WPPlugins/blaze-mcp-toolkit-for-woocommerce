@@ -3,7 +3,7 @@
         'name' => 'blazecommerce/blaze-mcp-toolkit-for-woocommerce',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '8972431d30d98ffa64307f2135acf96bcd99cdbb',
+        'reference' => '9996ae7f639b0c3a5e570211540420d8d621c214',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'blazecommerce/blaze-mcp-toolkit-for-woocommerce' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '8972431d30d98ffa64307f2135acf96bcd99cdbb',
+            'reference' => '9996ae7f639b0c3a5e570211540420d8d621c214',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

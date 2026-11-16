@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       Blaze MCP Toolkit for WooCommerce
- * Description:       Ask Claude or ChatGPT how your WooCommerce store is doing: sales, errors, failed jobs, updates and API access. Our tools are read-only.
- * Version:           1.1.0
+ * Description:       Ask Claude or ChatGPT how your WooCommerce store is doing: sales, payments, errors, failed jobs, updates and API access. Our tools are read-only.
+ * Version:           1.2.0
  * Requires at least: 6.9
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
  * WC requires at least: 10.9
- * WC tested up to:   11.2
+ * WC tested up to:   11.3
  * Author:            Blaze Commerce
  * Author URI:        https://blazecommerce.io
  * License:           GPL-3.0-or-later
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLZMCP_VERSION', '1.1.0' );
+define( 'BLZMCP_VERSION', '1.2.0' );
 define( 'BLZMCP_FILE', __FILE__ );
 define( 'BLZMCP_DIR', plugin_dir_path( __FILE__ ) );
 

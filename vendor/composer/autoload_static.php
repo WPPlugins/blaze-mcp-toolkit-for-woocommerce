@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitb868617b509ed28d91e5a9c5d7d573a6
+class ComposerStaticInit7f6072bd39043b60202db7d231a31b43
 {
     public static $prefixLengthsPsr4 = array (
         'B' =>
@@ -26,6 +26,7 @@ class ComposerStaticInitb868617b509ed28d91e5a9c5d7d573a6
         'Blaze\\McpToolkit\\Abilities\\AnalyticsNaming' => __DIR__ . '/../..' . '/src/Abilities/AnalyticsNaming.php',
         'Blaze\\McpToolkit\\Abilities\\HealthSummary' => __DIR__ . '/../..' . '/src/Abilities/HealthSummary.php',
         'Blaze\\McpToolkit\\Abilities\\McpExposure' => __DIR__ . '/../..' . '/src/Abilities/McpExposure.php',
+        'Blaze\\McpToolkit\\Abilities\\PaymentHealth' => __DIR__ . '/../..' . '/src/Abilities/PaymentHealth.php',
         'Blaze\\McpToolkit\\Abilities\\Registrar' => __DIR__ . '/../..' . '/src/Abilities/Registrar.php',
         'Blaze\\McpToolkit\\Abilities\\Store\\AbstractStoreAbility' => __DIR__ . '/../..' . '/src/Abilities/Store/AbstractStoreAbility.php',
         'Blaze\\McpToolkit\\Abilities\\Store\\ProductDetails' => __DIR__ . '/../..' . '/src/Abilities/Store/ProductDetails.php',
@@ -50,6 +51,10 @@ class ComposerStaticInitb868617b509ed28d91e5a9c5d7d573a6
         'Blaze\\McpToolkit\\Diagnostics\\ErrorGrouper' => __DIR__ . '/../..' . '/src/Diagnostics/ErrorGrouper.php',
         'Blaze\\McpToolkit\\Diagnostics\\JobsHealth' => __DIR__ . '/../..' . '/src/Diagnostics/JobsHealth.php',
         'Blaze\\McpToolkit\\Diagnostics\\LogSources' => __DIR__ . '/../..' . '/src/Diagnostics/LogSources.php',
+        'Blaze\\McpToolkit\\Diagnostics\\PaymentErrors' => __DIR__ . '/../..' . '/src/Diagnostics/PaymentErrors.php',
+        'Blaze\\McpToolkit\\Diagnostics\\PaymentMethods' => __DIR__ . '/../..' . '/src/Diagnostics/PaymentMethods.php',
+        'Blaze\\McpToolkit\\Diagnostics\\PaymentOrders' => __DIR__ . '/../..' . '/src/Diagnostics/PaymentOrders.php',
+        'Blaze\\McpToolkit\\Diagnostics\\PaymentRules' => __DIR__ . '/../..' . '/src/Diagnostics/PaymentRules.php',
         'Blaze\\McpToolkit\\Diagnostics\\Redactor' => __DIR__ . '/../..' . '/src/Diagnostics/Redactor.php',
         'Blaze\\McpToolkit\\Diagnostics\\UpdatesHealth' => __DIR__ . '/../..' . '/src/Diagnostics/UpdatesHealth.php',
         'Blaze\\McpToolkit\\Events\\EventRecorder' => __DIR__ . '/../..' . '/src/Events/EventRecorder.php',
@@ -100,9 +105,9 @@ class ComposerStaticInitb868617b509ed28d91e5a9c5d7d573a6
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitb868617b509ed28d91e5a9c5d7d573a6::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitb868617b509ed28d91e5a9c5d7d573a6::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitb868617b509ed28d91e5a9c5d7d573a6::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit7f6072bd39043b60202db7d231a31b43::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit7f6072bd39043b60202db7d231a31b43::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit7f6072bd39043b60202db7d231a31b43::$classMap;
 
         }, null, ClassLoader::class);
     }

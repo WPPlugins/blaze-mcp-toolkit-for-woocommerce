@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'blazecommerce/blaze-mcp-toolkit-for-woocommerce',
-        'pretty_version' => 'v1.2.0',
-        'version' => '1.2.0.0',
-        'reference' => '78221404873670d5bf50b907bc5b5fe7449f642b',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => 'ae6dcd55f946184ec7522d167356f7b39c8d36d0',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'blazecommerce/blaze-mcp-toolkit-for-woocommerce' => array(
-            'pretty_version' => 'v1.2.0',
-            'version' => '1.2.0.0',
-            'reference' => '78221404873670d5bf50b907bc5b5fe7449f642b',
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => 'ae6dcd55f946184ec7522d167356f7b39c8d36d0',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
